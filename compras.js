@@ -1,7 +1,7 @@
 const prompt = require('prompt-sync') ();
 
-//Primeira parte
 
+// Comentario novo primeira parte
 const MENU = `Escolha a loja desejada!
 1 - Loja de roupas
 2 - Loja de perfumes
